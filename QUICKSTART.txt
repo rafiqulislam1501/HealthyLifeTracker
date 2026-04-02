@@ -1,0 +1,78 @@
+===============================================================================
+                     HEALTHY LIFE TRACKER - QUICK START
+===============================================================================
+
+PROJECT LOCATION
+- C:\Users\Rafiq PC\Downloads\HealthyLifeTracker-App
+
+-------------------------------------------------------------------------------
+OPTION 1 - ONE-CLICK START (RECOMMENDED)
+-------------------------------------------------------------------------------
+
+1. Open project folder:
+   C:\Users\Rafiq PC\Downloads\HealthyLifeTracker-App
+2. Double-click RUN_APP.bat
+3. The app will build (if needed) and start automatically.
+
+-------------------------------------------------------------------------------
+OPTION 2 - POWERSHELL START
+-------------------------------------------------------------------------------
+
+Run the following command:
+
+cd "C:\Users\Rafiq PC\Downloads\HealthyLifeTracker-App"; if (!(Test-Path build)) { New-Item -ItemType Directory -Path build | Out-Null }; javac -d build HealthyLifeTrackerGUI.java; java -cp build HealthyLifeTrackerGUI
+
+-------------------------------------------------------------------------------
+FIRST-TIME USE
+-------------------------------------------------------------------------------
+
+1. Enter username on login prompt (example: ashraful).
+2. Click OK.
+3. Select date.
+4. Click Load Day.
+5. Enter health values and save each metric.
+
+-------------------------------------------------------------------------------
+APP SECTIONS
+-------------------------------------------------------------------------------
+
+- DASHBOARD      : Daily status, score, and progress bars
+- DAILY ENTRY    : Water, calories, exercise, BMI input
+- HISTORY        : Logged daily entries
+- SUMMARY        : Trends and generated insights
+- PROFILE & GOALS: Personal info and target settings
+
+-------------------------------------------------------------------------------
+GENERATED FILES (NORMAL BEHAVIOR)
+-------------------------------------------------------------------------------
+
+- build/*.class                                 (compiled Java output)
+- health_users/<username>_data.jsonl            (saved daily data)
+- health_users/<username>_profile.cfg           (profile and goals)
+- health_users/<username>_report_yyyyMMdd_HHmmss.txt (exported report)
+
+-------------------------------------------------------------------------------
+TROUBLESHOOTING
+-------------------------------------------------------------------------------
+
+1. Java not found:
+   Install JDK/JRE from https://www.java.com/download
+
+2. Build failed:
+   Ensure you are inside the project folder before running commands.
+
+3. App does not open:
+   Close old Java windows from Task Manager and run RUN_APP.bat again.
+
+-------------------------------------------------------------------------------
+SUPPORT FILES
+-------------------------------------------------------------------------------
+
+- HealthyLifeTrackerGUI.java  : Main source file
+- RUN_APP.bat                 : Launcher script
+- health_users/               : User data folder
+- README.md                   : Full project documentation
+
+===============================================================================
+READY: Run RUN_APP.bat and start tracking daily health.
+===============================================================================

@@ -1,0 +1,28 @@
+HEALTHY LIFE TRACKER - SPEAKER 4
+SAVE LOGIC, BMI, AND ANALYTICS
+==============================
+
+What to explain:
+- How values are saved for a specific date
+- How overwrite confirmation works
+- How BMI is calculated
+- How the app updates progress after saving
+
+Technical speaking points:
+Each health metric is saved for the selected date. Before writing a new value, the app checks whether data already exists and asks for confirmation if it might overwrite something. This prevents accidental loss of information.
+
+Code flow to mention:
+- saveWater(), saveCalories(), and saveExercise() store daily values
+- saveBmi() calculates BMI using height and weight
+- saveMetricWithOverwriteCheck() handles overwrite safety
+- persistAndReload() writes data and refreshes the screen
+- updateBars() updates the target progress bars
+
+BMI and analysis points:
+- Height can be entered in meters or centimeters
+- If height is greater than 3.0, it is treated as centimeters and converted
+- BMI is calculated using weight divided by height squared
+- The dashboard and summary use saved values to show averages and trends
+
+Good closing line:
+This part of the app is important because it combines safe saving, health calculation, and live feedback.

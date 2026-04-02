@@ -1,0 +1,28 @@
+HEALTHY LIFE TRACKER - SPEAKER 5
+REPORT EXPORT, CLEANUP, AND FINAL FLOW
+=====================================
+
+What to explain:
+- How report export works
+- How the project was cleaned up
+- Why the structure is easier to maintain
+- What makes the final version presentation-ready
+
+Technical speaking points:
+The app can export a text report for the selected user and date. The report includes the user name and a summary of the current data. The file name uses a timestamp so each export is unique.
+
+Code flow to mention:
+- exportReport() builds the report text
+- A timestamp is added to the report file name
+- The report is written into the health_users folder
+- The app saves data automatically when the window closes
+- Empty files are avoided when there is no real data to save
+
+Cleanup points:
+- Extra unused app versions were removed from the root
+- Generated class files are separated from source files
+- A gitignore file keeps build and data clutter out of version control
+- The documentation files are now organized for better presentation
+
+Good closing line:
+The final project is cleaner, more professional, and easier to explain in front of an audience.

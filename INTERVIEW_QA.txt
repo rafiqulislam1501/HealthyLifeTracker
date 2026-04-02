@@ -1,0 +1,38 @@
+HEALTHY LIFE TRACKER - INTERVIEW Q&A
+====================================
+
+Q1) What did you build?
+A) I built a Java Swing desktop app called Healthy Life Tracker for daily health monitoring. It tracks water intake, calories, exercise, and BMI, and supports multiple users with separate local data files.
+
+Q2) What problem does it solve?
+A) It helps users consistently track basic health behaviors in one simple interface and view daily progress and trends.
+
+Q3) Why did you choose Java Swing?
+A) Swing is lightweight, stable, and suitable for a standalone desktop app without external dependencies.
+
+Q4) How is the project structured?
+A) The runtime is centered on three required parts: main source file, launcher script, and user data folder. Documentation files are separated for onboarding and maintenance.
+
+Q5) How does data persistence work?
+A) Data is saved locally per user inside health_users. Each user has a data file and profile file. Reports are exported as timestamped text files.
+
+Q6) What cleanup/refactoring did you do?
+A) I removed non-essential files from root, separated generated build artifacts, and kept a minimal production-style structure.
+
+Q7) How did you prevent unnecessary file creation?
+A) I updated run behavior to use a dedicated build folder and adjusted save logic so empty data files are not created without real entries.
+
+Q8) What improvements did you make to documentation?
+A) I created professional README and quick-start guides, plus this interview-focused Q&A and technical documentation text.
+
+Q9) How do you run the app quickly?
+A) The easiest way is RUN_APP.bat. It prepares build output and launches the app.
+
+Q10) What are the main challenges you handled?
+A) Project simplification, reducing file clutter, preserving safety through backups, and improving maintainability.
+
+Q11) How would you improve this further?
+A) Add input validation enhancements, unit tests, packaging as executable JAR, and optional charting upgrades.
+
+Q12) Why is this project interview-ready now?
+A) It has a clean folder structure, documented architecture, clear run path, practical feature set, and maintainability improvements with clear technical decisions.

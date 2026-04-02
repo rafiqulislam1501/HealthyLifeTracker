@@ -1,0 +1,27 @@
+HEALTHY LIFE TRACKER - SPEAKER 3
+DATA HANDLING AND LOCAL STORAGE
+===============================
+
+What to explain:
+- How the username is converted into file names
+- How local storage is organized
+- How profile data is saved and loaded
+- How the app protects each user's records
+
+Technical speaking points:
+The app uses local file storage instead of a database. When the user enters a name, the code sanitizes it so it can safely become part of a file path. Then it creates separate files for that user inside the health_users folder.
+
+Code flow to mention:
+- initializeUserContext() asks for a username
+- sanitizeUserName() replaces unsafe characters
+- loadProfileData() reads the profile file if it exists
+- loadData() reads saved daily records line by line
+- saveProfileData() writes profile and goal settings back to disk
+
+Storage formats to mention:
+- JSON-like lines are used for daily records
+- .cfg files are used for profile settings
+- timestamped report files are created during export
+
+Good closing line:
+The storage design keeps the app simple, local, and separated by user.

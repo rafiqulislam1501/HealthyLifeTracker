@@ -1,0 +1,77 @@
+HEALTHY LIFE TRACKER - TECHNICAL DIAGRAMS AND PRINTING
+=======================================================
+
+Use this file when you need to explain diagrams, flow, and how report printing/export works.
+
+1) Simple Program Flow
+----------------------
+1. App starts from main().
+2. Login dialog asks for username.
+3. User folder and file paths are prepared.
+4. Saved data is loaded into memory.
+5. GUI tabs are displayed.
+6. User enters data and saves it.
+7. Dashboard and summary refresh.
+8. Report can be exported to a text file.
+
+2) Flowchart Idea for Presentation
+----------------------------------
+You can draw this as a simple flowchart:
+
+Start
+  -> Login
+  -> Load User Data
+  -> Show Dashboard
+  -> Enter Daily Values
+  -> Save Data
+  -> Update Summary
+  -> Export Report
+  -> End
+
+3) Class Relationship Idea
+--------------------------
+You can explain the code like this:
+- HealthyLifeTrackerGUI is the main window class.
+- DailyEntry stores one day's health values.
+- DailyJsonRecord helps read and write saved data.
+- UserProfile stores personal information and goals.
+- RoundedPanel is a small helper class for UI design.
+
+4) How Report Export Works
+--------------------------
+When the user clicks Export Report:
+- The program builds a text summary.
+- It adds the username and selected date.
+- It creates a timestamped file name.
+- It writes the report into the health_users folder.
+- It shows the saved report to the user.
+
+Example file name:
+- ashraful_report_20260402_075505.txt
+
+5) How the App "Prints" Information
+------------------------------------
+If someone asks about printing, explain it like this:
+- The app does not send directly to a printer.
+- Instead, it generates a readable text report.
+- That report can be opened, copied, saved, or printed later.
+- This is done using file writing in Java.
+
+6) Easy Diagram Text You Can Use
+--------------------------------
+Main Screen
+  -> Dashboard
+  -> Daily Entry
+  -> History
+  -> Summary
+  -> Profile & Goals
+
+Data Path
+  -> Username
+  -> User Files
+  -> Daily Records
+  -> Saved Report
+
+7) Best Short Explanation for Interview
+---------------------------------------
+The app follows a simple flow: login, load user data, enter health values, save them, and generate reports. The code separates UI, storage, and report handling so each part stays easy to manage.

@@ -1,0 +1,31 @@
+# Java build output
+build/
+*.class
+
+# Archives and packaged backups
+archive/
+backups/
+*.zip
+
+# Local app data (do not commit private user records)
+health_users/*.jsonl
+health_users/*.cfg
+health_users/*_report_*.txt
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+.vscode/
+.idea/
+
+# Presentation and export noise
+*.pptx~
+*.docx~

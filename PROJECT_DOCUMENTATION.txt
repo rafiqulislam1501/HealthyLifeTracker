@@ -1,0 +1,76 @@
+HEALTHY LIFE TRACKER - PROJECT DOCUMENTATION
+============================================
+
+1) Project Summary
+------------------
+Healthy Life Tracker is a Java Swing desktop application for daily health tracking.
+The app supports multiple users and stores each user's data separately.
+
+2) Core Features
+----------------
+- User login with username-based data separation
+- Daily entry for water, calories, exercise, and BMI
+- Dashboard with progress and health score insights
+- History and summary views for trends
+- Profile and goals management
+- Report export to text file
+
+3) Tech Stack
+-------------
+- Language: Java
+- UI: Java Swing
+- Runtime: Windows batch launcher
+- Data storage: Local files under health_users folder
+
+4) Final Project Structure
+--------------------------
+Required:
+- HealthyLifeTrackerGUI.java
+- RUN_APP.bat
+- health_users/
+
+Documentation:
+- README.md
+- QUICKSTART.md
+- QUICKSTART.txt
+- PROJECT_DOCUMENTATION.txt
+- INTERVIEW_QA.txt
+
+Optional:
+- backups/
+
+5) Data and File Behavior
+-------------------------
+Automatically generated when needed:
+- build/*.class (compile output)
+- health_users/<username>_data.jsonl
+- health_users/<username>_profile.cfg
+- health_users/<username>_report_yyyyMMdd_HHmmss.txt
+
+Improvements applied:
+- Root-level class files avoided by compiling/running from build folder
+- Empty user data files are not created when there is no data to save
+
+6) Cleanup Work Completed
+-------------------------
+- Removed unused alternative app variants from root workspace
+- Removed temporary cleanup folders from root
+- Kept only minimal required runtime files
+- Added professional documentation and quick-start files
+
+7) How to Run
+-------------
+Option A:
+- Double-click RUN_APP.bat
+
+Option B (PowerShell):
+- cd "C:\Users\Rafiq PC\Downloads\HealthyLifeTracker-App"
+- if (!(Test-Path build)) { New-Item -ItemType Directory -Path build | Out-Null }
+- javac -d build HealthyLifeTrackerGUI.java
+- java -cp build HealthyLifeTrackerGUI
+
+8) Notes
+--------
+- Java must be installed and available in PATH.
+- This project is local-first and does not require cloud services.
+- Source control ignore rules are provided in .gitignore.

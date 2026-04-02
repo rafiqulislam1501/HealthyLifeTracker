@@ -1,0 +1,28 @@
+HEALTHY LIFE TRACKER - SPEAKER 1
+PROJECT OVERVIEW AND STARTUP FLOW
+=================================
+
+What to explain:
+- What the application is
+- How the program starts
+- What files are important
+- Why the project was cleaned into a minimal structure
+
+Technical speaking points:
+Healthy Life Tracker is a Java Swing desktop application. The program starts from the main() method inside HealthyLifeTrackerGUI.java. When the app launches, it opens a login dialog, prepares the user folder, loads saved records, and then builds the main tabbed interface.
+
+Code flow to mention:
+- main() starts the GUI on the event dispatch thread
+- The constructor sets the window title, size, and layout
+- initializeUserContext() reads the username and prepares file paths
+- loadData() loads previously saved entries into memory
+- refreshAllViews() updates the screen after startup
+
+Important structure points:
+- One main source file controls the whole application
+- RUN_APP.bat starts the program on Windows
+- health_users stores all user-specific data files
+- build stores compiled output when the app is run from the launcher
+
+Good closing line:
+This project is organized so the startup flow, user data, and interface all work together in one desktop application.

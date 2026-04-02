@@ -1,0 +1,28 @@
+HEALTHY LIFE TRACKER - SPEAKER 2
+INTERFACE BUILDING AND DASHBOARD LOGIC
+======================================
+
+What to explain:
+- How the GUI is built in Swing
+- How the dashboard is assembled
+- How panels and tabs are used
+- How the screen updates when data changes
+
+Technical speaking points:
+The interface is built using JFrame, JTabbedPane, JPanel, JLabel, JTextField, and JProgressBar. The app uses a tabbed layout so each feature is separated into its own panel. The dashboard is the first major panel and acts as the summary screen.
+
+Code flow to mention:
+- createDashboardPanel() builds the main summary page
+- createDailyEntryPanel() builds the input page
+- createHistoryPanel() shows past entries in table form
+- createSummaryPanel() shows totals, averages, and insights
+- createProfilePanel() manages user information and goals
+
+Dashboard details:
+- Labels show current values for water, calories, exercise, and BMI
+- Progress bars show how close the user is to goals
+- A smart panel shows date, health score, and suggestion text
+- Recent activity and weekly trend panels help the user understand patterns
+
+Good closing line:
+The dashboard is the central screen because it combines visual feedback, progress tracking, and navigation in one place.
